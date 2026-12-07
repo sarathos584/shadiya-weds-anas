@@ -15,7 +15,7 @@ Open [http://127.0.0.1:3000](http://127.0.0.1:3000).
 
 The earlier hand-built invitation draft is available at `/editorial-preview`.
 
-The shareable Nikah card is available at `/card`. It fits within the viewport in portrait and landscape and includes the venue’s Google Maps link. The card’s sharing image is stored in `public/card/invite-preview.jpg`.
+The shareable wedding card is available at `/card`. It fits within the viewport in portrait and landscape and includes the venue’s Google Maps link. The card’s sharing image is stored in `public/card/invite-preview.jpg`.
 
 ## Layout
 

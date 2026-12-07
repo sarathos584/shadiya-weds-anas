@@ -9,13 +9,13 @@ const locality = "Kinassery, Kerala";
 const directions = "https://maps.app.goo.gl/BHVC23tHCDQ4tK3z7?g_st=ai";
 
 const cardUrl = "https://shadiya-weds-anas.vercel.app/card";
-const title = `Nikah Invitation · ${bride} & ${groom}`;
+const title = `Wedding Invitation · ${bride} & ${groom}`;
 const description = `Join us on ${date} at ${venue}, ${locality}.`;
 const shareImage = {
-  url: `${cardUrl}/invite-preview.jpg`,
+  url: `${cardUrl}/invite-preview.jpg?v=2`,
   width: 900,
   height: 1260,
-  alt: `Floral Nikah invitation for ${bride} and ${groom}`,
+  alt: `Floral wedding invitation for ${bride} and ${groom}`,
 };
 
 export const metadata: Metadata = {
@@ -37,7 +37,7 @@ export default function WeddingCardPage() {
           <header className={styles.heading}>
             <p className={styles.blessing} lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
             <div className={styles.ornament} aria-hidden="true"><span>✧</span></div>
-            <p className={styles.eyebrow}>Nikah Ceremony</p>
+            <p className={styles.eyebrow}>Wedding Ceremony</p>
             <h1 className={styles.names} id="couple-names">
               <span>{bride}</span>{" "}
               <span className={styles.ampersand}>&amp;</span>{" "}
